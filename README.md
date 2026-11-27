@@ -5,7 +5,7 @@
 </p>
 <p align="center"><b>▶ <a href="https://particles.floatingpragma.ai/">Open the live simulation</a></b> · <a href="https://particles.floatingpragma.ai/?page=matches">All matches with our universe</a></p>
 
-[**Live simulation**](https://particles.floatingpragma.ai/) · [Main paper](https://philpapers.org/rec/MUEFOC) · [Theory repository](https://github.com/FloatingPragma/observer-patch-holography) · [Pragma Research](https://floatingpragma.ai/)
+[**Live simulation**](https://particles.floatingpragma.ai/) · [Main paper](https://philpapers.org/rec/MUEFOC) · [Theory repository](https://github.com/FloatingPragma/observer-patch-holography) · [Pragma Research](https://floatingpragma.ai/) · [Contact](mailto:info@floatingpragma.ai)
 
 OPH-FPE (Observer-Patch Fundamental Physics Emergence) is a finite simulator
 for Observer-Patch Holography (OPH). It turns parts of the OPH consistency
@@ -226,3 +226,7 @@ has renderer instructions, hashes, an explicit claim boundary, and a hard
 200 MB size limit. The generated handoffs are intentionally ignored by Git.
 Build the single upload-ready visualizer-builder archive, including its guide
 and copy/paste prompt, with `python tools/build_visualizer_upload_bundle.py`.
+
+## Contact
+
+Questions, collaboration and press: [info@floatingpragma.ai](mailto:info@floatingpragma.ai).
